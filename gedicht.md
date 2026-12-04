@@ -6,7 +6,7 @@ Ik ging chillen met vrienden op straat
 
 Lekker buiten voetballen was tof en ik was in de weer met kattenkwaad
 
-<br><br>
+<br>
 
 Ieder jaar valt het me meer en meer op als ik door de straten loop: waar zullen ze toch zijn?
 
@@ -16,7 +16,7 @@ Kijk ik omhoog en gluur door de ramen naar binnen
 
 Dan zie ik de jeugd verstopt in slaapkamers en gamehoekjes, ik kan jullie bijna niet vinden.
 
-<br><br>
+<br>
 
 Ingedoken met een controller in de hand, kijk jij ook uren naar het beeldscherm
 
@@ -26,7 +26,7 @@ Je snapt natuurlijk dat Sint van die playstations, X-box, Nintendo’s, computer
 
 Gewoon omdat er geen computerspelen waren in mijn jeugd en ik dat nooit deed
 
-<br><br>
+<br>
 
 Ook hoor ik dat je -zeker in een party met vrienden- heel veel plezier kan maken
 
@@ -36,7 +36,7 @@ Ik wil dan ook niet beweren dat gamen een slechte hobby is
 
 En….met een beetje afwisseling, af en toe frisse lucht en gymnastiek is ook niks mis
 
-<br><br>
+<br>
 
 Daarom geef ik jou dit ter overweging mee als wijze raad van een oude man
 
@@ -46,7 +46,7 @@ En gun jouw lijf na een uurtje computerspel ook een uurtje fysieke arbeid
 
 Dan is jouw hoofd leeg, zijn jouw spieren weer uitgedaagd en kun je lekker jouw energie kwijt
 
-<br><br>
+<br>
 
 En weet je wat een leuke bijkomstigheid is van deze afwisseling in activiteiten
 
@@ -56,7 +56,7 @@ Je zegt gewoon: “Ik heb een afwisselend uur game-sport discipline in mijn dagr
 
 Een tip van Sinterklaas, doet hij ook en die beste man is kerngezond en al heel oud
 
-<br><br>
+<br>
 
 Genoeg over dat gamen gesproken voor nu, pak dat cadeau maar snel uit
 
@@ -66,6 +66,6 @@ Ik wens je voor het komend jaar alle goeds toe en vele mooie avonturen
 
 Het zou mooi zijn als ik je dan ook buiten tref en niet alleen door de ramen hoef te turen
 
-<br><br>
+<br>
 
 Groet van Sint en Piet!
