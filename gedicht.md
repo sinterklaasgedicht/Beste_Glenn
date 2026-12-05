@@ -10,7 +10,7 @@ Dan zie ik de jeugd verstopt in slaapkamers en gamehoekjes, ik kan jullie bijna 
 
 Ingedoken met een controller in de hand, kijk jij ook uren naar het beeldscherm<br>
 En af en toe hoor ik taal: nou, nou, nou dat is best wel ferm<br>
-Je snapt natuurlijk dat Sint van die playstations, X-box, Nintendo’s, computerspellen niet zo veel weet<br>
+Je snapt natuurlijk dat Sint van die Playstations, X-box, Nintendo’s, of computerspellen niet zo veel weet<br>
 Gewoon omdat er geen computerspelen waren in mijn jeugd en ik dat nooit deed
 
 Ook hoor ik dat je -zeker in een party met vrienden- heel veel plezier kan maken<br>
