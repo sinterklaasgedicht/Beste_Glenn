@@ -16,7 +16,7 @@ Gewoon omdat er geen computerspelen waren in mijn jeugd en ik dat nooit deed
 Ook hoor ik dat je -zeker in een party met vrienden- heel veel plezier kan maken<br>
 Ben je uren zoet en in een andere wereld gedoken om te bouwen, te winnen en te voorkomen dat iemand jou kan raken<br>
 Ik wil dan ook niet beweren dat gamen een slechte hobby is<br>
-En….met een beetje afwisseling, af en toe frisse lucht en gymnastiek is ook niks mis
+En ... met een beetje afwisseling, af en toe frisse lucht en gymnastiek is ook niks mis
 
 Daarom geef ik jou dit ter overweging mee als wijze raad van een oude man<br>
 Geniet van het gamen, joins in parties en maak zoveel plezier als je kan<br>
